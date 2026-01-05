@@ -10,7 +10,10 @@ using MiniCatalogo.Infrastructure.Repositories;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddSingleton<IRepository<Categoria>, CategoriaRepository>();
-builder.Services.AddSingleton<IRepository<Produto>, ProdutoRepository>();
+builder.Services.AddSingleton<ProdutoRepository>();
+builder.Services.AddSingleton<IRepository<Produto>>(sp => sp.GetRequiredService<ProdutoRepository>());
+builder.Services.AddSingleton<IProdutoRepository>(sp => sp.GetRequiredService<ProdutoRepository>());
+
 
 builder.Services.AddControllers();
 builder.Services.AddFluentValidationAutoValidation();

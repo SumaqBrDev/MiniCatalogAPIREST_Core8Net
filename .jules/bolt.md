@@ -1,0 +1,3 @@
+## 2024-07-25 - The `IQueryable` Placebo on In-Memory Collections
+**Learning:** Returning `IQueryable<T>` from a repository that uses an in-memory `List<T>` provides no performance benefit. The LINQ operations still execute in memory (using LINQ to Objects), and it creates a misleading API contract, suggesting database-level query optimization that doesn't exist.
+**Action:** Only use `IQueryable<T>` when the underlying data source has a query provider (like Entity Framework) that can translate expression trees into an efficient, out-of-process query (e.g., SQL). For in-memory collections, stick to `IEnumerable<T>` to provide an honest API contract.
