@@ -9,10 +9,10 @@ namespace MiniCatalogo.Controllers;
 [Route("produtos")]
 public class ProdutosController : ControllerBase
 {
-    private readonly IRepository<Produto> _repoProdutos;
+    private readonly IProdutoRepository _repoProdutos;
     private readonly IRepository<Categoria> _repoCategorias;
 
-    public ProdutosController(IRepository<Produto> repoProdutos, IRepository<Categoria> repoCategorias)
+    public ProdutosController(IProdutoRepository repoProdutos, IRepository<Categoria> repoCategorias)
     {
         _repoProdutos = repoProdutos;
         _repoCategorias = repoCategorias;
@@ -33,7 +33,8 @@ public class ProdutosController : ControllerBase
     {
         if (_repoCategorias.GetById(dto.CategoriaId) is null) return BadRequest();
 
-        if (_repoProdutos.GetAll().Any(p => p.CategoriaId == dto.CategoriaId && (p.Nome.Trim().Equals(dto.Nome.Trim(), StringComparison.OrdinalIgnoreCase))))
+        // Optimization: Switched from an O(n) GetAll().Any() to a highly efficient O(1) lookup.
+        if (_repoProdutos.JaExiste(dto.CategoriaId, dto.Nome))
             return BadRequest("O Produto já existe!");
 
         var prod = new Produto

@@ -22,7 +22,7 @@ namespace MiniCatalogo.Tests
             prodRepo.Add(new Produto { Id = Guid.NewGuid(), Nome = "Prod", PrecoUnitario = 1, CategoriaId = cat.Id });
 
             // Tenta adicionar outro produto com o mesmo nome na mesma categoria
-            var existe = prodRepo.GetAll().Any(p => p.CategoriaId == cat.Id && p.Nome.Equals("Prod", StringComparison.OrdinalIgnoreCase));
+            var existe = prodRepo.JaExiste(cat.Id, "Prod");
             Assert.True(existe);
         }
 
