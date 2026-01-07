@@ -33,7 +33,7 @@ public class ProdutosController : ControllerBase
     {
         if (_repoCategorias.GetById(dto.CategoriaId) is null) return BadRequest();
 
-        if (_repoProdutos.GetAll().Any(p => p.CategoriaId == dto.CategoriaId && (p.Nome.Trim().Equals(dto.Nome.Trim(), StringComparison.OrdinalIgnoreCase))))
+        if (_repoProdutos.Exists(p => p.CategoriaId == dto.CategoriaId && (p.Nome.Trim().Equals(dto.Nome.Trim(), StringComparison.OrdinalIgnoreCase))))
             return BadRequest("O Produto já existe!");
 
         var prod = new Produto
