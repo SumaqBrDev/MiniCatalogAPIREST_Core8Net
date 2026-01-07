@@ -8,4 +8,5 @@ public class ProdutoRepository : IRepository<Produto>
     public IEnumerable<Produto> GetAll() => _produtos; 
     public Produto? GetById(Guid id) => _produtos.FirstOrDefault(p => p.Id == id); 
     public void Add(Produto entity) => _produtos.Add(entity); 
+    public bool Exists(Func<Produto, bool> predicate) => _produtos.Any(predicate);
 }
