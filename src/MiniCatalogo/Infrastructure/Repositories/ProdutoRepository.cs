@@ -2,10 +2,11 @@ using MiniCatalogo.Domain.Entities;
 
 namespace MiniCatalogo.Infrastructure.Repositories;
 
-public class ProdutoRepository : IRepository<Produto> 
-{ 
-    private readonly List<Produto> _produtos = new(); 
-    public IEnumerable<Produto> GetAll() => _produtos; 
-    public Produto? GetById(Guid id) => _produtos.FirstOrDefault(p => p.Id == id); 
-    public void Add(Produto entity) => _produtos.Add(entity); 
+public class ProdutoRepository : IRepository<Produto>
+{
+    // Use a Dictionary for O(1) lookups, which is much faster than List.FirstOrDefault() O(n).
+    private readonly Dictionary<Guid, Produto> _produtos = new();
+    public IEnumerable<Produto> GetAll() => _produtos.Values;
+    public Produto? GetById(Guid id) => _produtos.GetValueOrDefault(id);
+    public void Add(Produto entity) => _produtos[entity.Id] = entity;
 }
