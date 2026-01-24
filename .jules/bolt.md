@@ -1,0 +1,7 @@
+## 2024-07-25 - Repository Optimization Breaks Order-Dependent Tests
+**Learning:** Replacing `List<T>` with `Dictionary<Guid, T>` in the in-memory repositories to achieve O(1) lookups is an invalid optimization for this specific codebase. The test suite contains tests (e.g., `Paginacao_Deve_Retornar_Produtos_Corretos`) that implicitly depend on the insertion order of elements, which `Dictionary.Values` does not guarantee.
+**Action:** Before optimizing any data structure, I must first verify if any downstream code, especially tests, relies on the order of elements. For this repository, I will avoid optimizations that change the collection's ordering behavior.
+
+## 2024-07-25 - LINQ `Where().Any()` is a Placebo Optimization
+**Learning:** For in-memory collections (LINQ to Objects), changing a query from `.Any(A && B)` to `.Where(A).Any(B)` provides no performance benefit. The `&&` operator already ensures short-circuiting, so the second condition is only evaluated if the first is true. The chained `Where().Any()` version is functionally identical but more verbose.
+**Action:** I will not implement LINQ optimizations without first confirming a true performance gain. For in-memory collections, I will rely on the built-in short-circuiting of boolean operators within `Any()` and `FirstOrDefault()` for compound conditions.
