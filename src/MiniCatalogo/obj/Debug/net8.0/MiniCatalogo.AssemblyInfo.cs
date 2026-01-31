@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniCatalogo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8400e26f7da8c65a753d31038b8e08a6151bbf44")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniCatalogo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniCatalogo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

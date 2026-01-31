@@ -1,33 +1,37 @@
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\MiniCatalogo.exe
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\MiniCatalogo.deps.json
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\MiniCatalogo.runtimeconfig.json
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\MiniCatalogo.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\MiniCatalogo.pdb
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\FluentValidation.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\Microsoft.OpenApi.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.csproj.AssemblyReference.cache
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.AssemblyInfoInputs.cache
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.AssemblyInfo.cs
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.csproj.CoreCompileInputs.cache
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.MvcApplicationPartsAssemblyInfo.cs
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets.development.json
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets\msbuild.MiniCatalogo.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets\msbuild.build.MiniCatalogo.props
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MiniCatalogo.props
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MiniCatalogo.props
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\staticwebassets.pack.json
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\scopedcss\bundle\MiniCatalogo.styles.css
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCata.3D5D0664.Up2Date
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\refint\MiniCatalogo.dll
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.pdb
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\MiniCatalogo.genruntimeconfig.cache
-C:\Users\team support\OneDrive\Personales\Proyectos Desarrollo\MiniCatalogoReady\src\MiniCatalogo\obj\Debug\net8.0\ref\MiniCatalogo.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/MiniCatalogo.staticwebassets.endpoints.json
+/app/src/MiniCatalogo/bin/Debug/net8.0/MiniCatalogo
+/app/src/MiniCatalogo/bin/Debug/net8.0/MiniCatalogo.deps.json
+/app/src/MiniCatalogo/bin/Debug/net8.0/MiniCatalogo.runtimeconfig.json
+/app/src/MiniCatalogo/bin/Debug/net8.0/MiniCatalogo.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/MiniCatalogo.pdb
+/app/src/MiniCatalogo/bin/Debug/net8.0/FluentValidation.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/FluentValidation.AspNetCore.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/FluentValidation.DependencyInjectionExtensions.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/app/src/MiniCatalogo/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.csproj.AssemblyReference.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/rpswa.dswa.cache.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.GeneratedMSBuildEditorConfig.editorconfig
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.AssemblyInfoInputs.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.AssemblyInfo.cs
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.csproj.CoreCompileInputs.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.MvcApplicationPartsAssemblyInfo.cs
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.MvcApplicationPartsAssemblyInfo.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.sourcelink.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/scopedcss/bundle/MiniCatalogo.styles.css
+/app/src/MiniCatalogo/obj/Debug/net8.0/staticwebassets.build.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/staticwebassets.build.json.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/staticwebassets.development.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/app/src/MiniCatalogo/obj/Debug/net8.0/swae.build.ex.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCata.3D5D0664.Up2Date
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.dll
+/app/src/MiniCatalogo/obj/Debug/net8.0/refint/MiniCatalogo.dll
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.pdb
+/app/src/MiniCatalogo/obj/Debug/net8.0/MiniCatalogo.genruntimeconfig.cache
+/app/src/MiniCatalogo/obj/Debug/net8.0/ref/MiniCatalogo.dll
