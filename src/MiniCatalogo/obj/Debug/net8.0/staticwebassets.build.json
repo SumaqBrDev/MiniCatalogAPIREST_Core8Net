@@ -1,11 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "LbeViQlvTraLx4eXBJ/yNsyNS8PCHclIJWx4NhMu/oY=",
-  "Source": "MiniCatalogo",
-  "BasePath": "_content/MiniCatalogo",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": []
-}
+{"Version":1,"Hash":"WJC6kCgT187HzAy6B9MnjbTKu6/dJCeE5ZRYPQj5U5w=","Source":"MiniCatalogo","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
