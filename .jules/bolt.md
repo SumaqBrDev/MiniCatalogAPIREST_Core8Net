@@ -1,0 +1,3 @@
+## 2025-05-22 - Hybrid Repository Pattern for Order and Speed
+**Learning:** In-memory repositories often face a trade-off between O(1) lookup performance and maintaining insertion order for pagination. A `List<T>` provides order but O(n) lookups, while a `Dictionary<K, T>` provides O(1) lookups but no guaranteed order in older .NET versions (though improved in .NET 8+).
+**Action:** Use a hybrid pattern with both a `List<T>` for ordered retrieval (`GetAll`) and a `Dictionary<Guid, T>` for fast lookups (`GetById`). Ensure `Add` updates both collections and handles potential duplicates via `Dictionary.Add`.
