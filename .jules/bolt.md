@@ -1,0 +1,3 @@
+## 2025-05-15 - Hybrid Repository Pattern for In-Memory Stores
+**Learning:** In-memory repositories in ASP.NET Core Singletons must balance O(1) lookup speed with preservation of insertion order (often required for pagination tests). A simple `List<T>` is O(n) for lookups. A `Dictionary` is O(1) but doesn't guarantee order. A hybrid pattern using both structures is the optimal solution. Additionally, thread-safety is critical; `lock` objects and returning a copy (e.g., `.ToList()`) in `GetAll` prevent `InvalidOperationException` during concurrent access.
+**Action:** Use the hybrid List/Dictionary pattern with thread-safety locks for any in-memory repository that requires both fast lookups and ordered retrieval.
